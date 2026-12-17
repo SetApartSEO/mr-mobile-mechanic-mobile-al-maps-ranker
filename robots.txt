@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://setapartseo.github.io/mr-mobile-mechanic-mobile-al-maps-ranker/sitemap.xml
